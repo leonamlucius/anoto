@@ -28,6 +28,7 @@ public class AuthService {
         }
 
         User user = loginMapper.toEntity(request);
+        user.setPassword(passwordEncoder.encode(request.password()));
 
         userRepository.save(user);
 
