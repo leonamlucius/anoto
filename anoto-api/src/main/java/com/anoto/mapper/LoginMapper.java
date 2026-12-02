@@ -12,6 +12,8 @@ public interface LoginMapper {
 
     @Mapping(target = "id", ignore = true)
     User toEntity(LoginRequest loginRequest);
+
+    @Mapping(target = "password", ignore = true)
     User toEntity(RegisterRequest registerRequest);
 
     LoginResponse toResponse(User user);
