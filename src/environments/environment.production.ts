@@ -1,3 +1,3 @@
 export const environment = {
-  apiUrl: 'https://continuously-toxic-southwest-threshold.trycloudflare.com',
+  apiUrl: 'https://leasing-replica-consequences-terrorism.trycloudflare.com',
 };
