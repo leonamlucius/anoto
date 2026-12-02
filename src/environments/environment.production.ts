@@ -1,3 +1,3 @@
 export const environment = {
-  apiUrl: 'https://specialties-updated-affects-helped.trycloudflare.com',
+  apiUrl: 'https://continuously-toxic-southwest-threshold.trycloudflare.com',
 };
