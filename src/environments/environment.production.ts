@@ -1,3 +1,3 @@
 export const environment = {
-  apiUrl: 'https://leasing-replica-consequences-terrorism.trycloudflare.com',
+  apiUrl: 'https://rotary-generate-pads-past.trycloudflare.com',
 };
